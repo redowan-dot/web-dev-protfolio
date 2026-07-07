@@ -91,7 +91,7 @@ ul li a{
     align-items: center; 
     max-width: 1200px;
     margin: auto;
-    background-color: #eaeaea;
+    background-color: #fff8f3;
 
 }
 
@@ -111,10 +111,53 @@ ul li a{
 
 .hero-left-btns{
     margin-top: 20px;
+    display: flex;
+    gap: 20px;
     
      
 }
 
 .main-hero{
-    background-color: #eaeaea;
+    background-color: #fff8f3;
 }
+
+
+
+/* ABOUT ME SECTION */
+
+.about-me-main{
+    background-color: #959191;
+    /* background-color: #fff8f3; */
+    padding: 50px 0;
+}
+
+
+.about-me-parents{
+    max-width: 1200px;
+    margin: 70px auto;
+    background-color: #fff8f3;
+    padding: 50px 50px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.about-me-parents p{
+    margin-top: 20px;
+}
+
+.about-box-parents{
+    display: flex;
+    gap: 20px;
+}
+
+.about-box-parents .box{
+    flex: 1;
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+
+
+ /* ABOUT ME SECTION END  */
