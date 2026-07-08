@@ -220,3 +220,56 @@ ul li a{
 
 
  /* what i do section end */
+
+
+
+ /* SUMMARY OF MY RESUME START */
+
+ .summary-of-resume{
+    max-width: 1200px;
+    margin: 70px auto;
+    padding: 50px;
+    background-color: #fff8f3;
+}
+
+.summary-of-resume h2{
+    text-align: center;
+    margin-bottom: 50px;
+    ;
+}
+
+.main-collamn{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 80px;
+}
+
+.resume-btn{
+    text-align: center;
+    margin-top: 50px;
+}
+
+.main-collamn h3{
+    padding-top: 50px;
+}
+
+.main-collamn p{
+    padding-bottom: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ /* SUMMARY OF MY RESUME END */
