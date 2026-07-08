@@ -161,3 +161,62 @@ ul li a{
 
 
  /* ABOUT ME SECTION END  */
+
+
+
+ /* what i do section start */
+
+ .what-i-do-main{
+    max-width: 1200px;
+    margin: 70px auto;
+    padding: 50px 50px;
+    background-color: #fff8f3;
+ }
+
+ .what-i-do-parents{
+     background-color: #fff8f3;
+
+ }
+
+ .what-i-do-box-parents{
+    display: flex;
+    gap: 20px;
+    padding: 50px 0;
+    
+ }
+
+ .what-i-do-parents h2{
+    
+    font-weight: 600;
+    font-size: 40px;
+    margin-bottom: 30px;
+    text-align: center;
+ }
+
+ .what-i-do-p{
+    font-size: 15px;
+    margin-bottom: 20px;
+    text-align: center;
+ }
+
+.what-i-do-box{
+    padding: 20px 50px;
+    background-color: #fff;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.what-i-do-box img{
+
+    padding-bottom: 20px;
+
+}
+
+.what-i-do-box h3{
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}        
+
+
+ /* what i do section end */
