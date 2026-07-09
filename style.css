@@ -229,13 +229,15 @@ ul li a{
     max-width: 1200px;
     margin: 70px auto;
     padding: 50px;
-    background-color: #fff8f3;
+    /* background-color: #fff8f3; */
 }
 
 .summary-of-resume h2{
     text-align: center;
     margin-bottom: 50px;
-    ;
+    font-size: 35px;
+    padding-bottom: 50px;
+    
 }
 
 .main-collamn{
@@ -307,4 +309,69 @@ ul li a{
     grid-area: six;
 }
 
+.amaging-parent h2{
+    padding-bottom: 50px;
+    font-weight: 700;
+    font-size: 40px;
+}
+
  /* AMAGING WOEK SECTION END */
+
+
+ /* footer section start */
+
+ .footer-main{
+    background-color: #fff8f3;
+ }
+
+ .footer-parents{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 50px;
+    padding: 50px 10px;
+    margin-top: 50px !important;
+    padding-top: 100px;
+    max-width: 1200px;
+    margin: auto;
+    background-color: #fff8f3;
+ }
+
+ .right-form{
+    outline: none;
+    display: grid;
+    grid-template-rows: repeat(1,1fr);
+    gap: 30px;
+    
+ }
+
+.right-form input,textarea{
+    width: 100%;
+    padding: 18px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+    width: 500px;
+    background-color: #fff;
+
+}
+
+.left-footer p{
+    padding-bottom: 30px;
+}
+
+textarea{
+    height: 200px;
+
+}
+
+.footer-parents h2{
+
+    padding-bottom: 50px;
+}
+
+
+
+
+ /* footer section end  */
